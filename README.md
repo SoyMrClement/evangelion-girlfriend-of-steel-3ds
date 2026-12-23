@@ -1,19 +1,42 @@
-# Neon Genesis Evangelion: Girlfriend of Steel para 3DS
+# Neon Genesis Evangelion: Girlfriend of Steel para Nintendo 3DS
 
-Port no oficial en desarrollo para Nintendo 3DS. Esta primera compilación incluye selección de castellano o inglés, voces japonesas y un menú con Nueva partida, Cargar partida, Ayuda, Ajustes y Logros.
+Port y traducción al castellano de Girlfriend of Steel para Nintendo 3DS. Proyecto de aficionados en desarrollo, con voces japonesas y selección de castellano o inglés. No está afiliado a los titulares de Evangelion.
 
-## Descarga
+## Descarga e instalación
 
-La primera versión preliminar se distribuirá como `EvaDemo68.cia` en **Releases**. La página incluirá un código QR para instalar el mismo archivo con FBI. SHA-256: `E08EFA08A7A20118367BCFA250D14CB73BB2E20B9D5FA75F1F7BDEB310796F6E`.
+- [Descargar EvaDemo68.cia](https://github.com/SoyMrClement/evangelion-girlfriend-of-steel-3ds/releases/download/v0.1.0-alpha/EvaDemo68.cia)
+- [Notas de la primera versión alfa](https://github.com/SoyMrClement/evangelion-girlfriend-of-steel-3ds/releases/tag/v0.1.0-alpha)
+- [Página del proyecto](https://themrclementhause.neocities.org/#proyectos)
 
-## Estado de esta compilación
+Para instalar por QR, abre FBI → Remote Install → Scan QR Code y escanea la imagen. También puedes descargar el CIA e instalarlo desde la tarjeta SD. Reserva al menos 1,3 GB libres.
 
-Es una versión preliminar. Quedan pendientes las pruebas de recorrido completo en Azahar y en una Old 3DS, la comparación exhaustiva de escenas y animaciones con el juego de PC y la revisión lingüística de 23 entradas del catálogo. La política del proyecto sobre imágenes de menores se explica dentro de Ayuda.
+[![QR de instalación de Girlfriend of Steel](QR-EvaDemo68.png)](https://github.com/SoyMrClement/evangelion-girlfriend-of-steel-3ds/releases/download/v0.1.0-alpha/EvaDemo68.cia)
+
+SHA-256 del CIA: E08EFA08A7A20118367BCFA250D14CB73BB2E20B9D5FA75F1F7BDEB310796F6E
+
+## Novedades de la Demo 68
+
+- Se incorporaron las transiciones ferroviarias C025 y C109 a partir de recursos del juego de PC.
+- El menú ofrece Nueva partida, Cargar partida, Ayuda, Ajustes y Logros.
+- El selector permite jugar en castellano o en inglés; las voces se mantienen en japonés.
+
+## Funciones del port
+
+- Retratos de personajes junto a los diálogos.
+- Música y efectos del juego original.
+- Guardado y carga de partidas con conservación del idioma elegido.
+- Acceso a Ayuda y Créditos desde el menú.
+- Compilación dirigida a Old 3DS y 2DS.
+
+## Estado de desarrollo
+
+Esta es una versión alfa para pruebas. La compilación y el empaquetado del CIA terminaron correctamente, pero aún faltan el recorrido completo en Azahar y las pruebas en una Old 3DS real. También continúa la comparación exhaustiva de escenas y animaciones con el PC y la revisión lingüística de 23 entradas del catálogo. La política del proyecto sobre imágenes de menores se explica dentro de Ayuda.
 
 La guía de instalación ilustrada, los manuales y el artbook se publicarán más adelante.
 
-## Instalación breve
+## Créditos
 
-Descarga el CIA de Releases e instálalo con FBI en una consola 3DS preparada para ejecutar software casero. Esta compilación ocupa aproximadamente 1,28 GB; deja espacio suficiente en la tarjeta SD. Al arrancar, elige el idioma desde el menú.
+- Titulares de Evangelion y del juego original — obra y recursos originales.
+- MrClement — proyecto de port y traducción para 3DS.
 
-El proyecto no está afiliado a Gainax, SEGA ni a los titulares de Evangelion.
+Proyecto no oficial de preservación y aficionados.
