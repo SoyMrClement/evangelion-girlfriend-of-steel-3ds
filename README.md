@@ -1,6 +1,14 @@
 # Neon Genesis Evangelion: Girlfriend of Steel para Nintendo 3DS
 
+![Banner ilustrado de Girlfriend of Steel](banner-web.png)
+
 Port y traducción al castellano de Girlfriend of Steel para Nintendo 3DS. Proyecto de aficionados en desarrollo, con voces japonesas y selección de castellano o inglés. No está afiliado a los titulares de Evangelion.
+
+## Icono y música
+
+![Icono del port](icon.png)
+
+[Escuchar SAMISI, pista del juego (WAV)](SAMISI-preview.wav)
 
 ## Descarga e instalación
 
